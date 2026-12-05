@@ -1,1 +1,9 @@
-{"_comment": "Akira Downloader (Android) — OTA version file. Ise GitHub release repo ki main branch mein rakhein (version.json), aur har nayi release par update karein. Ye file abhi CURRENT version batati hai, is liye app koi update dialog nahi dikhayegi.", "_comment_next_version_example": "Agli release ke liye: latest_version_code ko 9 karein, latest_version_name ko 2.3.4, download_url mein nayi APK ka GitHub Releases link daalein, sha256 mein us APK ka SHA-256 checksum daalein (optional), force_update ko true karein sirf tab jab purana version bilkul band karna ho.", "changelog": "• New version is here\n• The app is now faster and better", "download_url": "https://github.com/malikzia5051-cloud/akira-downloader/releases/download/v2.3.3/akira-downloader.apk", "force_update": false, "latest_version_code": 8, "latest_version_name": "2.3.3", "sha256": "0A7AA170CA814FC9772CB4A48D6A0624DA195302495F0EB04F4E7B20935DF7DD"}
+{
+    "_comment":  "Akira Downloader (Android) — OTA version file (updated automatically per release).",
+    "latest_version_code":  9,
+    "latest_version_name":  "2.3.4",
+    "force_update":  false,
+    "changelog":  "• Faster instant link sharing — share Akira Downloader with friends via our official website\n• Improved stability and smoother performance",
+    "download_url":  "https://github.com/malikzia5051-cloud/akira-downloader/releases/download/v2.3.4/akira-downloader.apk",
+    "sha256":  "076657EA7DDA1C505DD5DC35D49A734E240597A8C3421D7DB1371286EE455B47"
+}
